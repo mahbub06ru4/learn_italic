@@ -1,31 +1,18 @@
-# Goethe-Zertifikat A1, A2 and B1: exam structure
+# PLIDA, CILS and CELI at A1 and A2
 
-Source: https://www.goethe.de/de/spr/prf.html (checked 2026-12-08). Data lives in `src/data/exam-config/index.ts`.
+Checked on the official sites on 2026-12-08. The data lives in `src/data/exam-config/index.ts`.
 
-## Goethe-Zertifikat A1: Start Deutsch 1 (verified)
+These are **three separate systems**. The app does not assume that their formats match. It fills in only what was confirmed and leaves every other value `null`, marked "not verified".
 
-| Module | Parts | Time | Points |
-|---|---|---|---|
-| Hören | 3 | about 20 min | 15 |
-| Lesen | 3 | 25 min | 15 |
-| Schreiben | 2 | 20 min | 15 |
-| Sprechen | 3 (group) | about 15 min | 15 |
+| System | Body | Levels in this course | Confirmed | Not verified |
+|---|---|---|---|---|
+| PLIDA | Società Dante Alighieri | PLIDA A1, PLIDA A2 | Four skills tested (Ascolto, Lettura, Scrittura, Parlato). PLIDA A2 inItalia exists for the EU long-term permit and is taken only in Italy. PLIDA Juniores exists | Timings and points. The official pages disagree on whether adult PLIDA starts at A1 or A2. A local committee page gives 18/30 per skill, which is unconfirmed |
+| CILS | Università per Stranieri di Siena | CILS A1, CILS A2 | 60 points in total. Each skill is scored separately and must reach its own pass threshold. A failed skill can be retaken within 18 months. Versions: integrazione in Italia, standard, bambini (8-11), adolescenti (12-16). Results take about 3 months | Parts, minutes and points per section |
+| CELI | Università per Stranieri di Perugia | CELI Impatto (A1), CELI 1 (A2) | CELI Impatto = A1 and CELI 1 = A2. Certificates do not expire. CELI immigrati (A1-B1) and CELI adolescenti (A2-B2) exist | Parts, minutes and points. The description PDFs could not be fetched |
 
-- The written exam takes 65 minutes in total.
-- Points are scaled to 100: 75 for the written exam and 25 for the oral exam. A pass needs at least 60 of 100, with every part taken.
-- A1 German is usually asked for when joining a spouse (Ehegattennachzug). Always check the current rules for your case with the German embassy in Dhaka.
+Sources:
+- PLIDA: https://plida.dante.global/it/esami-plida/ and https://plida.dante.global/it/plida_a2_initalia/
+- CILS: https://cils.unistrasi.it/1/98/Esami_CILS.htm and https://cils.unistrasi.it/1/117/83/La_valutazione.htm
+- CELI: https://cvcl.unistrapg.it/pagine/esami-celi-generici
 
-## Goethe-Zertifikat A2 (not yet verified)
-
-- It has the same four modules.
-- Timings and points are left `null` until they are checked against the current Durchführungsbestimmungen.
-
-## Goethe-Zertifikat B1 (not yet verified)
-
-- The exam is modular: each module can be taken and passed on its own.
-- Timings are left `null` until they are verified.
-- B1 is accepted for the settlement permit (Niederlassungserlaubnis) and for naturalisation (Einbürgerung). Those cases have other requirements too, so check with the authority.
-
-## telc and ÖSD
-
-These are not covered yet. The master prompt says to add them only after their formats have been verified.
+Before relying on any of this, confirm it with the exam centre. Formats and dates change.

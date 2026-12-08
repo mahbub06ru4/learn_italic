@@ -87,7 +87,7 @@ export function validateBackup(data: unknown): { errors: string[]; counts: { les
   const errors: string[] = [];
   const counts = { lessons: 0, srs: 0, attempts: 0, notebook: 0 };
   if (!isObj(data)) return { errors: ['Not a backup file (expected a JSON object).'], counts };
-  if (data.app !== 'italian-mastery-180') errors.push('This file is not a Italian Mastery 180 backup.');
+  if (data.app !== 'italian-mastery-180') errors.push('This file is not an Italian Mastery 180 backup.');
   if (data.version !== 1) errors.push(`Unsupported backup version: ${String(data.version)}.`);
   const check = (key: keyof typeof counts, ok: (r: Record<string, unknown>) => boolean, what: string) => {
     const arr = data[key];

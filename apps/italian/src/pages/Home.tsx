@@ -36,7 +36,7 @@ export function Home() {
       <Card className="space-y-2" role="note" aria-label="Current status">
         <h2 className="font-semibold">Where this course stands</h2>
         <p className="text-sm">
-          Being built step by step. Done: the alphabet page and {LESSONS.length} of the 58 full lessons. All content is a <strong>draft</strong> that still needs review by Italian and Bangla speakers. There are <strong>no native recordings yet</strong>: Listen buttons use your device&apos;s Italian voice and say so. Speaking practice records you so you can listen back; nothing scores your pronunciation.
+          Written: the alphabet page and all {LESSONS.length} full lessons (lessons 3 to 60). All content is a <strong>draft</strong> that still needs review by Italian and Bangla speakers. There are <strong>no native recordings yet</strong>: Listen buttons use your device&apos;s Italian voice and say so. Speaking practice records you so you can listen back; nothing scores your pronunciation.
         </p>
         <p className="text-sm text-muted-foreground">This course does not promise a pass, an official level, a job or a visa. Visa and residence rules are set by the Italian authorities and differ by case. {EXAM_NOTICE}</p>
       </Card>

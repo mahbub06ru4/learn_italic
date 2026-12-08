@@ -11,7 +11,7 @@ const newId = () => `n-${Date.now().toString(36)}-${Math.random().toString(36).s
 const findWord = (w: string) => { const t = w.trim(); return t ? ALL_VOCAB.find((v) => v.it === t) : undefined; };
 const fmt = (ts: number) => new Date(ts).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
 
-/** Personal notes, kept only in this browser (IndexedDB). A note may name a Italian word; if it matches a lesson word, its meaning is shown. */
+/** Personal notes, kept only in this browser (IndexedDB). A note may name an Italian word; if it matches a lesson word, its meaning is shown. */
 export function NotebookPage() {
   const [notes, setNotes] = useState<Note[] | null>(null);
   const [editing, setEditing] = useState<string | null>(null);

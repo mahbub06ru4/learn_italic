@@ -5,7 +5,7 @@ import { usePrefs } from '@/lib/prefs-context';
 
 const btn = 'inline-flex min-h-11 min-w-11 items-center justify-center gap-1 rounded-lg border border-border bg-card px-2 text-sm';
 
-/** Listen / Slow buttons for a Italian text. Says plainly when the sound is a synthetic voice or not available. */
+/** Listen / Slow buttons for an Italian text. Says plainly when the sound is a synthetic voice or not available. */
 export function Speak({ text, audioId, label }: { text: string; audioId?: string | null; label?: string }) {
   const { prefs } = usePrefs();
   const hasVoice = useItalianVoice();

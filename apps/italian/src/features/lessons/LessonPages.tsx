@@ -11,7 +11,7 @@ import { Ita, Tr, useLangs } from './show';
 import { WritingTaskCard } from '@/features/skills/WritingTask';
 import { SpeakingTaskCard } from '@/features/skills/SpeakingTask';
 
-const NEEDS_REVIEW = 'Draft: written for this course and not yet reviewed by a Italian teacher or a Bangla reviewer.';
+const NEEDS_REVIEW = 'Draft: written for this course and not yet reviewed by an Italian teacher or a Bangla reviewer.';
 
 export function LessonIndex() {
   const [done, setDone] = useState<Set<number>>(new Set());
@@ -21,7 +21,7 @@ export function LessonIndex() {
     <div className="mx-auto max-w-4xl space-y-6">
       <header className="space-y-2">
         <h1 className="text-2xl font-bold">Daily lessons</h1>
-        <p className="text-muted-foreground">60 lessons. Lessons 1 and 2 (letters and sounds) are on the Alphabet page. {LESSONS.length} of the 58 full lessons (3 to 60) are written so far. All text is written for this course.</p>
+        <p className="text-muted-foreground">60 lessons. Lessons 1 and 2 (letters and sounds) are on the Alphabet page. All {LESSONS.length} full lessons (3 to 60) are written. All text is written for this course.</p>
         <Badge>Draft content, needs review</Badge>
       </header>
       {groups.map(([label, items]) => (
