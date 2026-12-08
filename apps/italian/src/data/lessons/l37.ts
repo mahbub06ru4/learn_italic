@@ -1,0 +1,45 @@
+import type { Lesson } from './types';
+import { grammar, mcq, vocab } from './build';
+
+const U = 'l37';
+export const l37: Lesson = {
+  id: U, unit: 37,
+  objectives: ["দৈনন্দিন রুটিন প্রতিফলক ক্রিয়া দিয়ে বলতে পারব।", "mi, ti, si, ci, vi সঠিক জায়গায় বসাতে পারব।", "সকাল ও রাতের অভ্যাস বর্ণনা করতে পারব।"],
+  vocabulary: [
+    vocab(U, 1, "alzarsi", "mi alzo, ti alzi, si alza", "/alˈtsarsi/", "আলৎসার্সি", 'verb', "ওঠা (ঘুম থেকে)", "to get up", "routine", ["Mi alzo alle cinque e mezza.", "আমি সাড়ে পাঁচটায় উঠি।", "I get up at half past five."]),
+    vocab(U, 2, "svegliarsi", "mi sveglio, ti svegli", "/zveʎˈʎarsi/", "জ্‌ভেল্যার্সি", 'verb', "জেগে ওঠা", "to wake up", "routine", ["Mi sveglio senza sveglia.", "আমি অ্যালার্ম ছাড়াই জাগি।", "I wake up without an alarm."]),
+    vocab(U, 3, "lavarsi", "mi lavo, ti lavi, si lava", "/laˈvarsi/", "লাভার্সি", 'verb', "হাত-মুখ ধোয়া", "to wash (oneself)", "routine", ["Mi lavo le mani prima di mangiare.", "খাওয়ার আগে হাত ধুই।", "I wash my hands before eating."]),
+    vocab(U, 4, "vestirsi", "mi vesto, ti vesti", "/vesˈtirsi/", "ভেস্তির্সি", 'verb', "কাপড় পরা", "to get dressed", "routine", ["Mi vesto in fretta.", "তাড়াতাড়ি কাপড় পরি।", "I get dressed quickly."]),
+    vocab(U, 5, "prepararsi", "mi preparo, ti prepari", "/prepaˈrarsi/", "প্রেপারার্সি", 'verb', "তৈরি হওয়া", "to get ready", "routine", ["Ci prepariamo per uscire.", "আমরা বের হওয়ার জন্য তৈরি হচ্ছি।", "We are getting ready to go out."]),
+    vocab(U, 6, "riposarsi", "mi riposo, ti riposi", "/ripoˈzarsi/", "রিপোজার্সি", 'verb', "বিশ্রাম নেওয়া", "to rest", "routine", ["La domenica mi riposo.", "রবিবার আমি বিশ্রাম নিই।", "On Sundays I rest."]),
+    vocab(U, 7, "addormentarsi", "mi addormento", "/addormenˈtarsi/", "আদ্দোর্মেন্তার্সি", 'verb', "ঘুমিয়ে পড়া", "to fall asleep", "routine", ["Mi addormento subito.", "আমি সাথে সাথে ঘুমিয়ে পড়ি।", "I fall asleep straight away."]),
+    vocab(U, 8, "farsi la barba", "mi faccio la barba", "/ˈfarsi la ˈbarba/", "ফার্সি লা বার্বা", 'verb', "দাড়ি কামানো", "to shave", "routine", ["Mi faccio la barba ogni mattina.", "প্রতিদিন সকালে দাড়ি কামাই।", "I shave every morning."]),
+    vocab(U, 9, "la sveglia", "le sveglie", "/la ˈzveʎʎa/", "লা জ্‌ভেল্যা", 'noun', "অ্যালার্ম ঘড়ি", "alarm clock", "routine", ["La sveglia suona alle sei.", "অ্যালার্ম ছয়টায় বাজে।", "The alarm goes off at six."]),
+    vocab(U, 10, "in fretta", "—", "/in ˈfretta/", "ইন ফ্রেত্তা", 'phrase', "তাড়াহুড়ো করে", "in a hurry", "routine", ["La mattina mangio in fretta.", "সকালে তাড়াহুড়ো করে খাই।", "In the morning I eat in a hurry."]),
+    vocab(U, 11, "pettinarsi", "mi pettino, ti pettini", "/pettiˈnarsi/", "পেত্তিনার্সি", 'verb', "চুল আঁচড়ানো", "to comb one's hair", "routine", ["Mia figlia si pettina da sola.", "আমার মেয়ে নিজে চুল আঁচড়ায়।", "My daughter combs her own hair."]),
+  ],
+  grammar: [
+    grammar(U, 1, { name: "I verbi riflessivi", form: "alzarsi: mi alzo, ti alzi, si alza, ci alziamo, vi alzate, si alzano", bn: "প্রতিফলক ক্রিয়া নিজের ওপর করা কাজ বোঝায়। -arsi/-ersi/-irsi থেকে -si বাদ দিয়ে সাধারণ ক্রিয়ার মতো রূপ, আর আগে mi, ti, si, ci, vi, si। বাংলায় \"নিজেকে\" বলি না, কিন্তু ইতালিয়ানে সর্বনাম লাগে।", en: "Reflexive verbs describe actions done to oneself. Conjugate normally and put mi, ti, si, ci, vi, si before the verb. Bangla and English often have no pronoun, but Italian needs it.", whenToUse: "Daily routine.",
+      examples: [{ it: "I bambini si svegliano alle sette e si vestono da soli.", bn: "বাচ্চারা সাতটায় জাগে আর নিজেরা কাপড় পরে।", en: "The children wake up at seven and dress themselves.", kind: 'positive' }, { it: "Il sabato non mi alzo presto.", bn: "শনিবার আমি ভোরে উঠি না।", en: "On Saturdays I do not get up early.", kind: 'negative' }, { it: "A che ora vi alzate?", bn: "তোমরা কয়টায় ওঠো?", en: "What time do you get up?", kind: 'question' }],
+      commonMistakes: ["Io alzo alle sei (হবে Mi alzo)", "Si alziamo (হবে Ci alziamo)"] }),
+    grammar(U, 2, { name: "La posizione del pronome", form: "সর্বনাম ক্রিয়ার আগে: mi lavo; না-বাচকে non + সর্বনাম + ক্রিয়া: non mi lavo; modal-এর সাথে দুই রকম: devo alzarmi = mi devo alzare", bn: "সাধারণত সর্বনাম ক্রিয়ার ঠিক আগে। non তার আগে: Non mi sveglio। potere/dovere/volere থাকলে সর্বনাম অসমাপিকার শেষে যুক্ত হয় (alzarmi) অথবা modal-এর আগে বসে (mi devo alzare) — দুটোই সঠিক।", en: "The pronoun goes before the verb, after non. With modals it can attach to the infinitive (devo alzarmi) or go before the modal (mi devo alzare).", whenToUse: "Natural sentences.",
+      examples: [{ it: "Domani devo alzarmi alle quattro.", bn: "কাল আমাকে চারটায় উঠতে হবে।", en: "Tomorrow I have to get up at four.", kind: 'positive' }, { it: "Non ti riposi mai!", bn: "তুমি কখনো বিশ্রাম নাও না!", en: "You never rest!", kind: 'negative' }, { it: "Vi volete riposare un po'?", bn: "তোমরা কি একটু বিশ্রাম নিতে চাও?", en: "Do you want to rest a bit?", kind: 'question' }],
+      commonMistakes: ["Mi non alzo (হবে Non mi alzo)", "Devo alzare (mi দরকার: Devo alzarmi)"] }),
+  ],
+  dialogues: [
+    { id: 'd1', title: "সকালের রুটিন", lines: [{ speaker: "Luca", it: "Karim, a che ora ti alzi?", bn: "করিম, কয়টায় ওঠো?", en: "Karim, what time do you get up?" }, { speaker: "Karim", it: "Mi sveglio alle cinque per la preghiera. Poi mi riposo un po' e mi alzo alle sei.", bn: "নামাজের জন্য পাঁচটায় জাগি। তারপর একটু বিশ্রাম নিয়ে ছয়টায় উঠি।", en: "I wake up at five for prayer. Then I rest a bit and get up at six." }, { speaker: "Luca", it: "E poi?", bn: "তারপর?", en: "And then?" }, { speaker: "Karim", it: "Mi lavo, mi faccio la barba, mi vesto e faccio colazione in fretta.", bn: "হাত-মুখ ধুই, দাড়ি কামাই, কাপড় পরি আর তাড়াহুড়ো করে নাশতা করি।", en: "I wash, shave, get dressed and have a quick breakfast." }] },
+    { id: 'd2', title: "বাচ্চাদের সকাল", lines: [{ speaker: "Sara", it: "Nadia, i tuoi figli si preparano da soli?", bn: "নাদিয়া, তোমার বাচ্চারা কি নিজেরা তৈরি হয়?", en: "Nadia, do your children get ready by themselves?" }, { speaker: "Nadia", it: "Rafi sì, si veste da solo. Mia figlia è piccola, la aiuto io.", bn: "রাফি হ্যাঁ, নিজে কাপড় পরে। মেয়ে ছোট, আমি সাহায্য করি।", en: "Rafi does, he dresses himself. My daughter is small, I help her." }, { speaker: "Sara", it: "E la sera si addormentano presto?", bn: "আর রাতে তাড়াতাড়ি ঘুমায়?", en: "And do they fall asleep early in the evening?" }, { speaker: "Nadia", it: "Alle nove. Poi io finalmente mi riposo!", bn: "নয়টায়। তারপর অবশেষে আমি বিশ্রাম নিই!", en: "At nine. Then I finally rest!" }] },
+  ],
+  questions: [
+    mcq(U, 1, 'grammar', "reflexive", "Io ___ alle sei.", ["mi alzo", "alzo", "si alzo", "mi alza"], 0, "সঠিক উত্তর: io: mi + alzo।", "mi alzo."),
+    mcq(U, 2, 'grammar', "reflexive", "Noi ___ presto.", ["ci svegliamo", "si svegliamo", "vi svegliamo", "ci sveglia"], 0, "সঠিক উত্তর: noi: ci।", "ci."),
+    mcq(U, 3, 'grammar', "reflexive", "Loro ___ in fretta.", ["si vestono", "vi vestono", "si vestano", "ci vestono"], 0, "সঠিক উত্তর: loro: si + -ono।", "si vestono."),
+    mcq(U, 4, 'grammar', "position", "Correct:", ["Non mi lavo.", "Mi non lavo.", "Non lavo mi.", "Mi lavo non."], 0, "non + সর্বনাম + ক্রিয়া।", "non mi lavo."),
+    mcq(U, 5, 'grammar', "position", "Correct:", ["Devo alzarmi presto.", "Devo alzare mi presto.", "Mi devo alzarmi presto.", "Devo mi alzare presto."], 0, "অসমাপিকার সাথে যুক্ত।", "Devo alzarmi."),
+    mcq(U, 6, 'vocabulary', "routine", "\"addormentarsi\" means:", ["to fall asleep", "to wake up", "to rest", "to get dressed"], 0, "addormentarsi = ঘুমিয়ে পড়া।", "Fall asleep."),
+    mcq(U, 7, 'reading', "text", "Read: \"Sumi si sveglia alle 6, si prepara e alle 7 accompagna i figli a scuola.\" What does Sumi do at 7?", ["takes the children to school", "wakes up", "gets ready", "falls asleep"], 0, "সঠিক উত্তর: alle 7 accompagna i figli।", "School run."),
+    mcq(U, 8, 'reading', "text", "Same text: when does she wake up?", ["at 6", "at 7", "at 5", "at 8"], 0, "সঠিক উত্তর: si sveglia alle 6।", "At 6."),
+  ],
+  writing: { id: `${U}-w`, taskBn: "সকাল থেকে রাত পর্যন্ত আপনার রুটিন লিখুন, কমপক্ষে পাঁচটি প্রতিফলক ক্রিয়া দিয়ে।", taskEn: "Write your routine from morning to night with at least five reflexive verbs.", minWords: 35, maxWords: 70, usefulPhrases: ["Mi sveglio ...", "Mi alzo ...", "Mi lavo e mi vesto ...", "La sera mi riposo ..."], model: "Mi sveglio alle cinque e mezza. Prima prego, poi mi alzo e mi lavo. Mi vesto e mi preparo in fretta perché alle sette comincio a lavorare. Il pomeriggio torno a casa e mi riposo un'ora. La sera ceno con mio fratello e alle undici mi addormento.", checklist: ["পাঁচটি প্রতিফলক ক্রিয়া", "সর্বনাম সঠিক", "সময়"] },
+  speaking: { id: `${U}-s`, promptIt: "Raccontate la vostra mattina, dalla sveglia all'uscita di casa.", promptBn: "অ্যালার্ম থেকে বাড়ি থেকে বের হওয়া পর্যন্ত আপনার সকাল বলুন।", sample: "La sveglia suona alle sei. Mi sveglio, ma mi alzo alle sei e dieci. Mi lavo, mi vesto e faccio colazione. Esco alle sette.", checklist: ["প্রতিফলক ক্রিয়া", "সময়", "ক্রম (prima, poi)"] },
+};
