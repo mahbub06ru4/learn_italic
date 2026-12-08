@@ -1,0 +1,45 @@
+import type { Lesson } from './types';
+import { grammar, mcq, vocab } from './build';
+
+const U = 'l50';
+export const l50: Lesson = {
+  id: U, unit: 50,
+  objectives: ["imperfetto কালের রূপ গঠন করতে পারব।", "অতীতের অভ্যাস ও বর্ণনা imperfetto দিয়ে বলতে পারব।", "শৈশবের কথা বলতে পারব।"],
+  vocabulary: [
+    vocab(U, 1, "abitavo", "abitavi, abitava", "/abiˈtavo/", "আবিতাভো", 'other', "থাকতাম (imperfetto)", "I used to live", "past", ["Da bambino abitavo in un villaggio.", "ছোটবেলায় গ্রামে থাকতাম।", "As a child I lived in a village."]),
+    vocab(U, 2, "ero", "eri, era, eravamo, eravate, erano", "/ˈɛro/", "এরো", 'other', "ছিলাম (essere, imperfetto)", "I was", "past", ["Quando ero piccolo, ero molto timido.", "ছোট থাকতে খুব লাজুক ছিলাম।", "When I was little, I was very shy."]),
+    vocab(U, 3, "avevo", "avevi, aveva, avevamo, avevate, avevano", "/aˈvevo/", "আভেভো", 'other', "ছিল আমার (avere, imperfetto)", "I had", "past", ["Avevo un cane che si chiamava Lalu.", "আমার একটা কুকুর ছিল, নাম লালু।", "I had a dog called Lalu."]),
+    vocab(U, 4, "il villaggio", "i villaggi", "/il vilˈladdʒo/", "ইল ভিল্লাজ্জো", 'noun', "গ্রাম", "village", "places", ["Il mio villaggio era vicino al fiume.", "আমার গ্রাম নদীর কাছে ছিল।", "My village was near the river."]),
+    vocab(U, 5, "il fiume", "i fiumi", "/il ˈfjume/", "ইল ফিউমে", 'noun', "নদী", "river", "places", ["D'estate nuotavamo nel fiume.", "গ্রীষ্মে আমরা নদীতে সাঁতার কাটতাম।", "In summer we used to swim in the river."]),
+    vocab(U, 6, "da bambino", "da bambina", "/da bamˈbino/", "দা বামবিনো", 'phrase', "ছোটবেলায়", "as a child", "time", ["Da bambina giocavo con le mie cugine.", "ছোটবেলায় কাজিনদের সাথে খেলতাম।", "As a child I played with my cousins."]),
+    vocab(U, 7, "di solito", "—", "/di ˈsɔlito/", "দি সোলিতো", 'phrase', "সাধারণত", "usually", "frequency", ["Di solito andavamo a scuola a piedi.", "সাধারণত আমরা হেঁটে স্কুলে যেতাম।", "We usually walked to school."]),
+    vocab(U, 8, "il ricordo", "i ricordi", "/il riˈkɔrdo/", "ইল রিকোর্দো", 'noun', "স্মৃতি", "memory", "feelings", ["Ho bei ricordi della mia infanzia.", "শৈশবের সুন্দর স্মৃতি আছে।", "I have good memories of my childhood."]),
+    vocab(U, 9, "l'infanzia", "—", "/linˈfantsja/", "লিনফান্‌ৎসিয়া", 'noun', "শৈশব", "childhood", "time", ["La mia infanzia era felice.", "আমার শৈশব সুখের ছিল।", "My childhood was happy."]),
+    vocab(U, 10, "timido", "timida, timidi, timide", "/ˈtimido/", "তিমিদো", 'adjective', "লাজুক", "shy", "personality", ["Mio figlio è timido con gli sconosciuti.", "আমার ছেলে অপরিচিতদের সাথে লাজুক।", "My son is shy with strangers."]),
+    vocab(U, 11, "felice", "felici", "/feˈlitʃe/", "ফেলিচে", 'adjective', "সুখী", "happy", "feelings", ["Eravamo poveri ma felici.", "আমরা গরিব ছিলাম তবে সুখী।", "We were poor but happy."]),
+  ],
+  grammar: [
+    grammar(U, 1, { name: "L'imperfetto: forme", form: "-are: parlavo, parlavi, parlava, parlavamo, parlavate, parlavano; -ere: leggevo...; -ire: dormivo...; অনিয়মিত: essere → ero, eri, era, eravamo, eravate, erano; fare → facevo; bere → bevevo; dire → dicevo", bn: "-are/-ere/-ire বাদ দিয়ে -va- যুক্ত মূল: parla-, legge-, dormi- + -vo, -vi, -va, -vamo, -vate, -vano। প্রায় সব ক্রিয়া নিয়মিত। essere সম্পূর্ণ অনিয়মিত (ero)।", en: "Imperfetto: stem vowel + -vo, -vi, -va, -vamo, -vate, -vano. Almost all verbs are regular; essere is irregular (ero, eri, era...).", whenToUse: "Describing the past.",
+      examples: [{ it: "Mio padre lavorava nei campi e mia madre cucinava per tutti.", bn: "বাবা মাঠে কাজ করতেন আর মা সবার জন্য রাঁধতেন।", en: "My father worked in the fields and my mother cooked for everyone.", kind: 'positive' }, { it: "Non avevamo la televisione.", bn: "আমাদের টিভি ছিল না।", en: "We did not have a television.", kind: 'negative' }, { it: "Dove abitavi da bambina?", bn: "ছোটবেলায় কোথায় থাকতে?", en: "Where did you live as a child?", kind: 'question' }],
+      commonMistakes: ["io era (হবে io ero)", "parlevo (হবে parlavo)"] }),
+    grammar(U, 2, { name: "L'imperfetto: usi", form: "অতীতের অভ্যাস (di solito, ogni giorno, sempre): Ogni estate andavamo dai nonni; বর্ণনা (মানুষ, জায়গা, আবহাওয়া, বয়স, অনুভূতি): Era una casa grande, Avevo dieci anni, Faceva caldo", bn: "imperfetto ব্যবহার হয় অতীতের অভ্যাস (করতাম) ও পটভূমির বর্ণনায় (ছিল)। বয়স, সময়, আবহাওয়া, অনুভূতি অতীতে সাধারণত imperfetto: Quando avevo dieci anni...", en: "Use the imperfetto for past habits (used to) and background descriptions: age, time, weather, feelings, places.", whenToUse: "Childhood, memories, descriptions.",
+      examples: [{ it: "Ogni venerdì andavamo in moschea con il nonno.", bn: "প্রতি শুক্রবার দাদার সাথে মসজিদে যেতাম।", en: "Every Friday we went to the mosque with Grandfather.", kind: 'positive' }, { it: "Non faceva mai freddo nel mio villaggio.", bn: "আমার গ্রামে কখনো ঠান্ডা পড়ত না।", en: "It was never cold in my village.", kind: 'negative' }, { it: "Com'era la tua scuola?", bn: "তোমার স্কুল কেমন ছিল?", en: "What was your school like?", kind: 'question' }],
+      commonMistakes: ["Quando ho avuto dieci anni (বয়স: avevo)", "Ogni estate siamo andati (অভ্যাস: andavamo)"] }),
+  ],
+  dialogues: [
+    { id: 'd1', title: "শৈশব", lines: [{ speaker: "Sara", it: "Karim, com'era la tua infanzia?", bn: "করিম, তোমার শৈশব কেমন ছিল?", en: "Karim, what was your childhood like?" }, { speaker: "Karim", it: "Abitavo in un villaggio vicino a Comilla. Eravamo sette in famiglia.", bn: "কুমিল্লার কাছে একটা গ্রামে থাকতাম। পরিবারে আমরা সাতজন ছিলাম।", en: "I lived in a village near Comilla. There were seven of us in the family." }, { speaker: "Sara", it: "Che cosa facevi di solito?", bn: "সাধারণত কী করতে?", en: "What did you usually do?" }, { speaker: "Karim", it: "La mattina andavo a scuola e il pomeriggio giocavo a cricket nei campi.", bn: "সকালে স্কুলে যেতাম আর বিকেলে মাঠে ক্রিকেট খেলতাম।", en: "In the morning I went to school and in the afternoon I played cricket in the fields." }] },
+    { id: 'd2', title: "স্মৃতি", lines: [{ speaker: "Luca", it: "Nadia, avevi un animale da bambina?", bn: "নাদিয়া, ছোটবেলায় কোনো পোষা প্রাণী ছিল?", en: "Nadia, did you have a pet as a child?" }, { speaker: "Nadia", it: "Sì, avevamo delle galline e una mucca!", bn: "হ্যাঁ, আমাদের কয়েকটা মুরগি আর একটা গরু ছিল!", en: "Yes, we had some hens and a cow!" }, { speaker: "Luca", it: "Davvero? Eri felice?", bn: "সত্যি? সুখী ছিলে?", en: "Really? Were you happy?" }, { speaker: "Nadia", it: "Molto. Ho tanti bei ricordi.", bn: "খুব। অনেক সুন্দর স্মৃতি আছে।", en: "Very. I have lots of good memories." }] },
+  ],
+  questions: [
+    mcq(U, 1, 'grammar', "imperfetto", "Io ___ in un villaggio. (abitare)", ["abitavo", "abitava", "abitavano", "abitevo"], 0, "সঠিক উত্তর: io: -avo।", "abitavo."),
+    mcq(U, 2, 'grammar', "imperfetto", "Noi ___ felici. (essere)", ["eravamo", "erano", "siamo stati sempre", "eravate"], 0, "সঠিক উত্তর: essere: noi eravamo।", "eravamo."),
+    mcq(U, 3, 'grammar', "imperfetto", "Loro ___ molto. (leggere)", ["leggevano", "leggiavano", "leggevamo", "leggono"], 0, "সঠিক উত্তর: loro: -evano।", "leggevano."),
+    mcq(U, 4, 'grammar', "use", "Quando ___ dieci anni, abitavo a Sylhet.", ["avevo", "ho avuto", "ebbi", "avrò"], 0, "বয়স অতীতে: imperfetto।", "Age: avevo."),
+    mcq(U, 5, 'grammar', "use", "Ogni estate ___ dai nonni.", ["andavamo", "siamo andati una volta", "andremo", "andiamo ieri"], 0, "অভ্যাস: imperfetto।", "Habit: andavamo."),
+    mcq(U, 6, 'vocabulary', "time", "\"di solito\" means:", ["usually", "sometimes", "never", "once"], 0, "di solito = সাধারণত।", "Usually."),
+    mcq(U, 7, 'reading', "text", "Read: \"Da bambina Sumi abitava a Rajshahi. Ogni mattina prendeva il risciò per andare a scuola.\" How did Sumi go to school?", ["by rickshaw", "on foot", "by bus", "by car"], 0, "সঠিক উত্তর: prendeva il risciò।", "Rickshaw."),
+    mcq(U, 8, 'reading', "text", "Same text: is it a single event or a habit?", ["a habit", "a single event", "a future plan", "a wish"], 0, "ogni mattina + imperfetto = অভ্যাস।", "Habit."),
+  ],
+  writing: { id: `${U}-w`, taskBn: "আপনার শৈশবের বর্ণনা লিখুন: কোথায় থাকতেন, পরিবার, সাধারণত কী করতেন, কেমন লাগত (imperfetto)।", taskEn: "Describe your childhood: where you lived, family, what you usually did, how you felt (imperfetto).", minWords: 40, maxWords: 80, usefulPhrases: ["Da bambino/a abitavo ...", "La mia casa era ...", "Di solito ...", "Ero ..."], model: "Da bambino abitavo in un villaggio vicino a Barisal. La nostra casa era piccola ma c'era un grande giardino. Avevo tre fratelli. Ogni mattina andavamo a scuola a piedi. Il pomeriggio giocavamo a calcio vicino al fiume. In estate faceva molto caldo e pioveva tanto. Ero un bambino felice.", checklist: ["কমপক্ষে ছয়টি imperfetto", "অভ্যাস ও বর্ণনা", "di solito / ogni"] },
+  speaking: { id: `${U}-s`, promptIt: "Raccontate com'era la vostra casa da bambini e che cosa facevate il fine settimana.", promptBn: "ছোটবেলায় আপনার বাড়ি কেমন ছিল এবং সপ্তাহান্তে কী করতেন বলুন।", sample: "Da bambina abitavo a Khulna. La casa era vecchia e grande. Il venerdì andavamo dai nonni. Giocavo con le mie cugine e mangiavamo insieme.", checklist: ["imperfetto", "বর্ণনা", "অভ্যাস"] },
+};

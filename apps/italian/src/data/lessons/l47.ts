@@ -1,0 +1,45 @@
+import type { Lesson } from './types';
+import { grammar, mcq, vocab } from './build';
+
+const U = 'l47';
+export const l47: Lesson = {
+  id: U, unit: 47,
+  objectives: ["ফার্মেসিতে ওষুধ কিনতে পারব।", "বিধি ও পরামর্শ bisogna / si deve দিয়ে বুঝতে পারব।", "ওষুধ খাওয়ার নিয়ম (দিনে কতবার) বুঝতে পারব।"],
+  vocabulary: [
+    vocab(U, 1, "la medicina", "le medicine", "/la mediˈtʃina/", "লা মেদিচিনা", 'noun', "ওষুধ", "medicine", "health", ["Prendo questa medicina dopo i pasti.", "খাবারের পরে এই ওষুধ খাই।", "I take this medicine after meals."]),
+    vocab(U, 2, "la ricetta", "le ricette", "/la riˈtʃɛtta/", "লা রিচেত্তা", 'noun', "প্রেসক্রিপশন / রেসিপি", "prescription, recipe", "health", ["Per questo farmaco serve la ricetta.", "এই ওষুধের জন্য প্রেসক্রিপশন লাগে।", "You need a prescription for this medicine."]),
+    vocab(U, 3, "la compressa", "le compresse", "/la komˈprɛssa/", "লা কমপ্রেস্‌সা", 'noun', "ট্যাবলেট", "tablet", "health", ["Una compressa due volte al giorno.", "দিনে দুবার একটা ট্যাবলেট।", "One tablet twice a day."]),
+    vocab(U, 4, "lo sciroppo", "gli sciroppi", "/lo ʃiˈrɔppo/", "লো শিরোপ্পো", 'noun', "সিরাপ", "syrup", "health", ["Lo sciroppo per la tosse è dolce.", "কাশির সিরাপ মিষ্টি।", "The cough syrup is sweet."]),
+    vocab(U, 5, "il farmacista", "i farmacisti", "/il farmaˈtʃista/", "ইল ফার্মাচিস্তা", 'noun', "ফার্মাসিস্ট", "pharmacist", "health", ["Chiedi consiglio al farmacista.", "ফার্মাসিস্টের পরামর্শ নাও।", "Ask the pharmacist for advice."]),
+    vocab(U, 6, "la volta", "le volte", "/la ˈvɔlta/", "লা ভোলতা", 'noun', "বার", "time (occasion)", "health", ["Tre volte al giorno.", "দিনে তিনবার।", "Three times a day."]),
+    vocab(U, 7, "il pasto", "i pasti", "/il ˈpasto/", "ইল পাস্তো", 'noun', "খাবার (বেলা)", "meal", "health", ["Prendere dopo i pasti.", "খাবারের পরে খাবেন।", "To be taken after meals."]),
+    vocab(U, 8, "a stomaco vuoto", "—", "/a ˈstɔmako ˈvwɔto/", "আ স্তোমাকো ভুয়োতো", 'phrase', "খালি পেটে", "on an empty stomach", "health", ["Non prenda il farmaco a stomaco vuoto.", "খালি পেটে ওষুধ খাবেন না।", "Do not take the medicine on an empty stomach."]),
+    vocab(U, 9, "bisogna", "—", "/biˈzoɲɲa/", "বিজন্যা", 'other', "প্রয়োজন, করতে হয়", "it is necessary", "rules", ["Bisogna bere molta acqua.", "অনেক পানি পান করতে হবে।", "You need to drink lots of water."]),
+    vocab(U, 10, "riposare", "riposo, ho riposato", "/ripoˈzare/", "রিপোজারে", 'verb', "বিশ্রাম নেওয়া", "to rest", "health", ["Il medico dice di riposare.", "ডাক্তার বিশ্রাম নিতে বলেন।", "The doctor says to rest."]),
+    vocab(U, 11, "il dolore", "i dolori", "/il doˈlore/", "ইল দোলোরে", 'noun', "ব্যথা", "pain", "health", ["Ha qualcosa per il dolore?", "ব্যথার জন্য কিছু আছে?", "Do you have something for the pain?"]),
+  ],
+  grammar: [
+    grammar(U, 1, { name: "Bisogna / si deve + infinito", form: "bisogna + অসমাপিকা (bisogna riposare); si deve + অসমাপিকা (si deve prendere a stomaco pieno); non bisogna / non si deve (করা উচিত নয়)", bn: "সাধারণ নিয়ম বা পরামর্শ, নির্দিষ্ট ব্যক্তি ছাড়া: bisogna (প্রয়োজন) বা si deve (করতে হয়)। এদের রূপ বদলায় না। ওষুধের নির্দেশে খুব প্রচলিত।", en: "General rules without a specific person: bisogna or si deve + infinitive. They never change form. Very common in medical instructions.", whenToUse: "Advice, instructions, rules.",
+      examples: [{ it: "Bisogna prendere la medicina per sette giorni.", bn: "সাত দিন ওষুধ খেতে হবে।", en: "You need to take the medicine for seven days.", kind: 'positive' }, { it: "Non si deve guidare dopo questa compressa.", bn: "এই ট্যাবলেটের পরে গাড়ি চালানো যাবে না।", en: "You must not drive after this tablet.", kind: 'negative' }, { it: "Bisogna avere la ricetta?", bn: "প্রেসক্রিপশন লাগে?", en: "Do you need a prescription?", kind: 'question' }],
+      commonMistakes: ["Bisogna di riposare (হবে Bisogna riposare)", "Si devono bere (সাধারণত si deve bere)"] }),
+    grammar(U, 2, { name: "La frequenza", form: "una volta / due volte / tre volte al giorno; ogni otto ore; prima / dopo i pasti; la mattina e la sera; per cinque giorni", bn: "ওষুধের নিয়ম: সংখ্যা + volte al giorno (দিনে কতবার), ogni + ঘণ্টা (প্রতি কত ঘণ্টায়), prima / dopo i pasti (খাবারের আগে / পরে), per + দিন (কতদিন)।", en: "Dosage: number + volte al giorno, ogni + hours, prima / dopo i pasti, per + days.", whenToUse: "Understanding instructions.",
+      examples: [{ it: "Una compressa ogni otto ore, dopo i pasti.", bn: "প্রতি আট ঘণ্টায় একটা ট্যাবলেট, খাবারের পরে।", en: "One tablet every eight hours, after meals.", kind: 'positive' }, { it: "Non più di tre volte al giorno.", bn: "দিনে তিনবারের বেশি নয়।", en: "No more than three times a day.", kind: 'negative' }, { it: "Quante volte al giorno lo prendo?", bn: "দিনে কতবার খাব?", en: "How many times a day do I take it?", kind: 'question' }],
+      commonMistakes: ["due volta (হবে due volte)", "al giorno-কে a giorno বলা"] }),
+  ],
+  dialogues: [
+    { id: 'd1', title: "ফার্মেসিতে", lines: [{ speaker: "Nadia", it: "Buongiorno, ho mal di testa e un po' di febbre. Ha qualcosa?", bn: "সুপ্রভাত, মাথা ব্যথা আর একটু জ্বর। কিছু আছে?", en: "Good morning, I have a headache and a slight fever. Do you have something?" }, { speaker: "Farmacista", it: "Sì, questo è senza ricetta. Una compressa ogni otto ore.", bn: "হ্যাঁ, এটা প্রেসক্রিপশন ছাড়া পাওয়া যায়। প্রতি আট ঘণ্টায় একটা।", en: "Yes, this does not need a prescription. One tablet every eight hours." }, { speaker: "Nadia", it: "Prima o dopo i pasti?", bn: "খাবারের আগে না পরে?", en: "Before or after meals?" }, { speaker: "Farmacista", it: "Dopo i pasti. Non si deve prendere a stomaco vuoto. E bisogna bere molto.", bn: "খাবারের পরে। খালি পেটে খাওয়া যাবে না। আর অনেক পানি পান করতে হবে।", en: "After meals. You must not take it on an empty stomach. And you need to drink a lot." }] },
+    { id: 'd2', title: "শিশুর সিরাপ", lines: [{ speaker: "Karim", it: "Mio figlio ha la tosse. Ha uno sciroppo per bambini?", bn: "আমার ছেলের কাশি। বাচ্চাদের সিরাপ আছে?", en: "My son has a cough. Do you have a children's syrup?" }, { speaker: "Farmacista", it: "Quanti anni ha?", bn: "ওর বয়স কত?", en: "How old is he?" }, { speaker: "Karim", it: "Cinque anni.", bn: "পাঁচ বছর।", en: "Five." }, { speaker: "Farmacista", it: "Allora cinque millilitri due volte al giorno. Se la tosse non passa, bisogna andare dal pediatra.", bn: "তাহলে দিনে দুবার পাঁচ মিলি। কাশি না কমলে শিশু বিশেষজ্ঞের কাছে যেতে হবে।", en: "Then five millilitres twice a day. If the cough does not go away, you need to see the paediatrician." }] },
+  ],
+  questions: [
+    mcq(U, 1, 'grammar', "bisogna", "___ riposare.", ["Bisogna", "Bisogna di", "Bisognano", "Si bisogna"], 0, "bisogna + অসমাপিকা।", "bisogna + infinitive."),
+    mcq(U, 2, 'grammar', "si deve", "Non ___ guidare.", ["si deve", "si devono", "deve si", "si dovere"], 0, "si deve অপরিবর্তিত।", "si deve."),
+    mcq(U, 3, 'vocabulary', "dosage", "\"due volte al giorno\" means:", ["twice a day", "two days", "every two hours", "two tablets"], 0, "volte = বার।", "Twice a day."),
+    mcq(U, 4, 'vocabulary', "dosage", "\"a stomaco vuoto\" means:", ["on an empty stomach", "after meals", "with water", "at night"], 0, "খালি পেটে।", "Empty stomach."),
+    mcq(U, 5, 'vocabulary', "health", "\"la ricetta\" at the pharmacy is:", ["the prescription", "the receipt", "the price", "the tablet"], 0, "ricetta = প্রেসক্রিপশন।", "Prescription."),
+    mcq(U, 6, 'grammar', "dosage", "Every eight hours:", ["ogni otto ore", "otto volte ogni", "otto ore al giorno", "tutte otto ore"], 0, "ogni + ঘণ্টা।", "ogni otto ore."),
+    mcq(U, 7, 'reading', "leaflet", "Read: \"Adulti: 1 compressa 3 volte al giorno. Non superare la dose. Non somministrare ai bambini sotto i 12 anni.\" Can a 10-year-old take it?", ["No.", "Yes.", "Only one tablet.", "Only with food."], 0, "১২ বছরের কম বয়সীদের নয়।", "No."),
+    mcq(U, 8, 'reading', "leaflet", "Same leaflet: how many tablets a day for adults?", ["3", "1", "12", "6"], 0, "সঠিক উত্তর: 1 compressa 3 volte।", "Three."),
+  ],
+  writing: { id: `${U}-w`, taskBn: "একজন ফ্ল্যাটমেটকে লিখুন ডাক্তার কী বলেছেন: কোন ওষুধ, কতবার, কী করতে হবে ও কী করা যাবে না।", taskEn: "Write to a flatmate what the doctor said: which medicine, how often, what to do and not to do.", minWords: 30, maxWords: 65, usefulPhrases: ["Il medico dice che ...", "Devo prendere ...", "volte al giorno", "Bisogna / Non si deve ..."], model: "Ciao Ali!\nSono tornato dal medico. Ho l'influenza. Devo prendere una compressa tre volte al giorno, dopo i pasti, per cinque giorni. Bisogna bere molta acqua e riposare. Non si deve andare al lavoro per tre giorni.\nRahim", checklist: ["ওষুধ ও কতবার", "bisogna / si deve", "না-বাচক নিয়ম"] },
+  speaking: { id: `${U}-s`, promptIt: "In farmacia: spiegate il problema, chiedete un farmaco e come prenderlo.", promptBn: "ফার্মেসিতে: সমস্যা বলুন, ওষুধ চান এবং কীভাবে খেতে হবে জিজ্ঞেস করুন।", sample: "Buongiorno, ho mal di gola e la tosse. Ha qualcosa senza ricetta? Quante volte al giorno lo prendo? Prima o dopo i pasti?", checklist: ["উপসর্গ", "senza ricetta", "কতবার / কখন"] },
+};
