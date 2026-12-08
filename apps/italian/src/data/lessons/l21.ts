@@ -1,0 +1,45 @@
+import type { Lesson } from './types';
+import { grammar, mcq, vocab } from './build';
+
+const U = 'l21';
+export const l21: Lesson = {
+  id: U, unit: 21,
+  objectives: ["কোন ভাষা বলি ও কতটা ভালো বলি জানাতে পারব।", "perché দিয়ে কারণ বলতে পারব।", "ইতালিয়ান কেন শিখছি ব্যাখ্যা করতে পারব।"],
+  vocabulary: [
+    vocab(U, 1, "imparare", "imparo, ho imparato", "/impaˈrare/", "ইমপারারে", 'verb', "শেখা", "to learn", "education", ["Imparo dieci parole ogni giorno.", "আমি প্রতিদিন দশটা শব্দ শিখি।", "I learn ten words every day."]),
+    vocab(U, 2, "insegnare", "insegno, ho insegnato", "/inseɲˈɲare/", "ইনসেন্যারে", 'verb', "শেখানো", "to teach", "education", ["Laura insegna italiano agli stranieri.", "লাউরা বিদেশিদের ইতালিয়ান শেখান।", "Laura teaches Italian to foreigners."]),
+    vocab(U, 3, "difficile", "difficili", "/difˈfitʃile/", "দিফ্‌ফিচিলে", 'adjective', "কঠিন", "difficult", "education", ["La grammatica è difficile.", "ব্যাকরণ কঠিন।", "Grammar is difficult."]),
+    vocab(U, 4, "facile", "facili", "/ˈfatʃile/", "ফাচিলে", 'adjective', "সহজ", "easy", "education", ["La pronuncia italiana è facile.", "ইতালিয়ান উচ্চারণ সহজ।", "Italian pronunciation is easy."]),
+    vocab(U, 5, "bene", "—", "/ˈbɛne/", "বেনে", 'other', "ভালোভাবে", "well", "education", ["Parli bene l'italiano!", "তুমি ভালো ইতালিয়ান বলো!", "You speak Italian well!"]),
+    vocab(U, 6, "abbastanza", "—", "/abbaˈstantsa/", "আব্বাস্তান্‌ৎসা", 'other', "মোটামুটি, যথেষ্ট", "quite, enough", "education", ["Capisco abbastanza bene.", "আমি মোটামুটি ভালো বুঝি।", "I understand quite well."]),
+    vocab(U, 7, "la lingua madre", "le lingue madri", "/la ˈliŋgwa ˈmadre/", "লা লিংগুয়া মাদ্রে", 'noun', "মাতৃভাষা", "mother tongue", "languages", ["La mia lingua madre è il bengalese.", "আমার মাতৃভাষা বাংলা।", "My mother tongue is Bengali."]),
+    vocab(U, 8, "lo straniero", "gli stranieri", "/lo straˈnjɛro/", "লো স্ত্রানিয়েরো", 'noun', "বিদেশি", "foreigner", "people", ["Il corso è per stranieri.", "কোর্সটি বিদেশিদের জন্য।", "The course is for foreigners."]),
+    vocab(U, 9, "il permesso di soggiorno", "i permessi di soggiorno", "/il perˈmesso di sodˈdʒorno/", "ইল পের্মেস্‌সো দি সজ্জর্নো", 'noun', "বসবাসের অনুমতিপত্র", "residence permit", "Italy", ["Ho il permesso di soggiorno per lavoro.", "আমার কাজের জন্য বসবাসের অনুমতি আছে।", "I have a residence permit for work."]),
+    vocab(U, 10, "l'esame", "gli esami", "/leˈzame/", "লেজামে", 'noun', "পরীক্ষা", "exam", "education", ["L'esame di italiano è a maggio.", "ইতালিয়ান পরীক্ষা মে মাসে।", "The Italian exam is in May."]),
+    vocab(U, 11, "perché", "—", "/perˈke/", "পের্কে", 'other', "কারণ", "because", "connectors", ["Studio italiano perché lavoro qui.", "আমি ইতালিয়ান পড়ি কারণ এখানে কাজ করি।", "I study Italian because I work here."]),
+  ],
+  grammar: [
+    grammar(U, 1, { name: "Parlare una lingua", form: "parlare + ভাষা (আর্টিকেল ছাড়া): Parlo inglese; বিশেষণ ক্রিয়ার পরে: Parlo bene / male / un po' l'italiano; studiare / imparare + l'italiano (আর্টিকেলসহ)", bn: "parlare-এর সঙ্গে ভাষা সাধারণত আর্টিকেল ছাড়া, কিন্তু মাঝে bene, un po' থাকলে আর্টিকেল ফিরে আসে: Parlo bene l'italiano। studiare, imparare-এর সাথে আর্টিকেল: Studio l'italiano।", en: "After parlare languages usually have no article, but with an adverb in between the article comes back: Parlo bene l'italiano. With studiare/imparare: Studio l'italiano.", whenToUse: "Talking about languages.",
+      examples: [{ it: "Parlo bene il bengalese e abbastanza bene l'inglese.", bn: "আমি বাংলা ভালো বলি আর ইংরেজি মোটামুটি ভালো।", en: "I speak Bengali well and English quite well.", kind: 'positive' }, { it: "Mia moglie non parla italiano.", bn: "আমার স্ত্রী ইতালিয়ান বলে না।", en: "My wife does not speak Italian.", kind: 'negative' }, { it: "Da quanto tempo studi l'italiano?", bn: "কতদিন ধরে ইতালিয়ান পড়ছ?", en: "How long have you been studying Italian?", kind: 'question' }],
+      commonMistakes: ["Parlo italiano bene (স্বাভাবিক: Parlo bene l'italiano)", "Studio italiano মাঝে চলে, তবে l'italiano বেশি স্বাভাবিক"] }),
+    grammar(U, 2, { name: "Perché + motivo", form: "Perché ...? → Perché + বাক্য (কারণ ...); per + ক্রিয়ামূল (... জন্য): Studio per lavorare", bn: "প্রশ্ন ও উত্তর দুটোতেই perché। উদ্দেশ্য বোঝাতে per + অসমাপিকা: per trovare lavoro (কাজ পাওয়ার জন্য)।", en: "perché asks why and also means because. For purpose use per + infinitive: per trovare lavoro.", whenToUse: "Explaining reasons.",
+      examples: [{ it: "Imparo l'italiano per trovare un lavoro migliore.", bn: "আরও ভালো কাজ পেতে আমি ইতালিয়ান শিখছি।", en: "I am learning Italian to find a better job.", kind: 'positive' }, { it: "Non vado al corso perché lavoro la sera.", bn: "আমি কোর্সে যাই না কারণ সন্ধ্যায় কাজ করি।", en: "I do not go to the course because I work in the evening.", kind: 'negative' }, { it: "Perché studi l'italiano?", bn: "তুমি কেন ইতালিয়ান পড়ো?", en: "Why do you study Italian?", kind: 'question' }],
+      commonMistakes: ["Perché? Perché di lavoro (হবে Per lavoro / Perché lavoro)", "per trovo (হবে per trovare)"] }),
+  ],
+  dialogues: [
+    { id: 'd1', title: "ভাষা নিয়ে কথা", lines: [{ speaker: "Insegnante", it: "Rahim, perché studi l'italiano?", bn: "রহিম, তুমি কেন ইতালিয়ান পড়ো?", en: "Rahim, why do you study Italian?" }, { speaker: "Rahim", it: "Perché lavoro in Italia e voglio parlare con i colleghi.", bn: "কারণ আমি ইতালিতে কাজ করি আর সহকর্মীদের সাথে কথা বলতে চাই।", en: "Because I work in Italy and I want to talk to my colleagues." }, { speaker: "Insegnante", it: "Che lingue parli?", bn: "কোন কোন ভাষা বলো?", en: "What languages do you speak?" }, { speaker: "Rahim", it: "Bengalese, inglese e un po' di arabo. L'italiano è difficile, ma imparo!", bn: "বাংলা, ইংরেজি আর একটু আরবি। ইতালিয়ান কঠিন, তবে শিখছি!", en: "Bengali, English and a little Arabic. Italian is difficult, but I am learning!" }] },
+    { id: 'd2', title: "পরীক্ষা", lines: [{ speaker: "Nadia", it: "Sumi, fai l'esame di italiano?", bn: "সুমি, তুমি কি ইতালিয়ান পরীক্ষা দিচ্ছ?", en: "Sumi, are you taking the Italian exam?" }, { speaker: "Sumi", it: "Sì, a giugno. Serve per il permesso di soggiorno UE.", bn: "হ্যাঁ, জুনে। এটা ইইউ দীর্ঘমেয়াদি অনুমতির জন্য দরকার।", en: "Yes, in June. It is needed for the EU long-term permit." }, { speaker: "Nadia", it: "Che livello?", bn: "কোন লেভেল?", en: "What level?" }, { speaker: "Sumi", it: "A2. Studio ogni sera con un'app.", bn: "A2। প্রতি সন্ধ্যায় একটা অ্যাপে পড়ি।", en: "A2. I study every evening with an app." }] },
+  ],
+  questions: [
+    mcq(U, 1, 'grammar', "languages", "Correct:", ["Parlo bene l'italiano.", "Parlo l'italiano bene molto.", "Parlo bene italiano il.", "Bene parlo italiano."], 0, "bene থাকলে আর্টিকেলসহ।", "With bene, use the article."),
+    mcq(U, 2, 'grammar', "reason", "Studio italiano ___ trovare lavoro.", ["per", "perché", "di", "a"], 0, "উদ্দেশ্য: per + অসমাপিকা।", "per + infinitive."),
+    mcq(U, 3, 'grammar', "reason", "Non vengo ___ sono stanco.", ["perché", "per", "che", "quando"], 0, "কারণ + বাক্য: perché।", "perché + clause."),
+    mcq(U, 4, 'vocabulary', "education", "\"insegnare\" means:", ["to teach", "to learn", "to study", "to explain"], 0, "insegnare = শেখানো।", "To teach."),
+    mcq(U, 5, 'vocabulary', "languages", "\"la lingua madre\" is:", ["mother tongue", "second language", "foreign language", "Italian"], 0, "মাতৃভাষা।", "Mother tongue."),
+    mcq(U, 6, 'vocabulary', "opposites", "The opposite of \"facile\" is:", ["difficile", "bene", "abbastanza", "nuovo"], 0, "সঠিক উত্তর: facile ↔ difficile।", "difficile."),
+    mcq(U, 7, 'reading', "ad", "Read: \"Corso gratuito di italiano per stranieri. Livelli A1 e A2. Martedì e giovedì, 18-20.\" How much does it cost?", ["nothing", "20 euros", "18 euros", "it does not say"], 0, "gratuito = বিনামূল্যে।", "Free."),
+    mcq(U, 8, 'reading', "ad", "Same ad: who is the course for?", ["foreigners", "Italian children", "teachers", "tourists only"], 0, "সঠিক উত্তর: per stranieri।", "Foreigners."),
+  ],
+  writing: { id: `${U}-w`, taskBn: "ইতালিয়ান কোর্সের ভর্তি ফর্মের প্রশ্নের উত্তর লিখুন: কোন ভাষা বলেন, কতটা, কেন ইতালিয়ান শিখছেন।", taskEn: "Answer an Italian course enrolment question: which languages you speak, how well, why you are learning Italian.", minWords: 25, maxWords: 60, usefulPhrases: ["La mia lingua madre è ...", "Parlo bene ...", "Studio l'italiano perché ...", "per ..."], model: "La mia lingua madre è il bengalese. Parlo bene l'inglese e capisco un po' l'hindi. Studio l'italiano perché vivo a Roma con la mia famiglia. Voglio parlare con i medici e con gli insegnanti di mio figlio.", checklist: ["মাতৃভাষা", "দক্ষতার মাত্রা", "perché বা per দিয়ে কারণ"] },
+  speaking: { id: `${U}-s`, promptIt: "Rispondete: che lingue parlate, quale è facile o difficile, perché imparate l'italiano.", promptBn: "উত্তর দিন: কোন ভাষা বলেন, কোনটা সহজ বা কঠিন, কেন ইতালিয়ান শিখছেন।", sample: "Parlo bengalese, inglese e un po' di italiano. L'italiano non è facile, ma la pronuncia è facile. Imparo l'italiano perché lavoro qui.", checklist: ["ভাষার তালিকা", "facile / difficile", "perché"] },
+};
