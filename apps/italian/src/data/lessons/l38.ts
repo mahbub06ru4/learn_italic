@@ -33,7 +33,7 @@ export const l38: Lesson = {
   questions: [
     mcq(U, 1, 'grammar', "passato", "Io ___ lavorato.", ["ho", "sono", "hai", "ha"], 0, "সঠিক উত্তর: avere: io ho।", "ho."),
     mcq(U, 2, 'grammar', "passato", "Noi ___ mangiato.", ["abbiamo", "avete", "hanno", "siamo"], 0, "সঠিক উত্তর: noi: abbiamo।", "abbiamo."),
-    mcq(U, 3, 'grammar', "participle", "dormire → ___", ["dormito", "dormato", "dormuto", "dormito no"], 0, "সঠিক উত্তর: -ire → -ito।", "dormito."),
+    mcq(U, 3, 'grammar', "participle", "dormire → ___", ["dormito", "dormato", "dormuto", "dorminto"], 0, "সঠিক উত্তর: -ire → -ito।", "dormito."),
     mcq(U, 4, 'grammar', "participle", "ricevere → ___", ["ricevuto", "ricevito", "ricevato", "ricevesto"], 0, "সঠিক উত্তর: -ere → -uto।", "ricevuto."),
     mcq(U, 5, 'grammar', "negation", "Correct:", ["Non ho capito.", "Ho non capito.", "Ho capito non.", "Non capito ho."], 0, "সঠিক উত্তর: non + avere + participle।", "Non ho capito."),
     mcq(U, 6, 'vocabulary', "time", "\"stamattina\" means:", ["this morning", "tomorrow morning", "yesterday morning", "every morning"], 0, "stamattina = আজ সকালে।", "This morning."),
