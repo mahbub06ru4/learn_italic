@@ -10,8 +10,8 @@ const BN = /[ঀ-৿]/;
 const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const PRON = new Set(['io', 'tu', 'lui', 'lei', 'noi', 'voi', 'loro', 'ho', 'ha', 'hai', 'sono', 'è', 'mi', 'ti', 'si']);
 const POS = new Set(['noun', 'verb', 'adjective', 'phrase', 'other']);
-// Days and months are normally used without an article.
-const NO_ARTICLE = /^(lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica|gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)$/;
+// Days, months, midday and midnight are normally used without an article.
+const NO_ARTICLE = /^(lunedì|martedì|mercoledì|giovedì|venerdì|sabato|domenica|gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre|mezzogiorno|mezzanotte)$/;
 const ARTICLE = /^(il |lo |la |i |gli |le |l')/;
 
 /** Lower-case stem used to check that an example uses the word (verbs change their endings, nouns and adjectives their last vowel). */

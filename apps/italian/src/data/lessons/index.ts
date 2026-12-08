@@ -11,8 +11,14 @@ import { l11 } from './l11';
 import { l12 } from './l12';
 import { l13 } from './l13';
 import { l14 } from './l14';
+import { l15 } from './l15';
+import { l16 } from './l16';
+import { l17 } from './l17';
+import { l18 } from './l18';
+import { l19 } from './l19';
+import { l20 } from './l20';
 
-export const LESSONS: Lesson[] = [l03, l04, l05, l06, l07, l08, l09, l10, l11, l12, l13, l14];
+export const LESSONS: Lesson[] = [l03, l04, l05, l06, l07, l08, l09, l10, l11, l12, l13, l14, l15, l16, l17, l18, l19, l20];
 export const lessonByUnit = (n: number) => LESSONS.find((l) => l.unit === n);
 export const ALL_VOCAB = LESSONS.flatMap((l) => l.vocabulary);
 export const ALL_GRAMMAR = LESSONS.flatMap((l) => l.grammar);
